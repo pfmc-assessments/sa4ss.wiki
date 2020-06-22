@@ -21,14 +21,14 @@ Chantel, Ian, and Melissa Monk use markdown. Kelli and Aaron (for hake) use LaTe
 Meet again after CAPAM in New Zealand.
 
 ## 2019-10-24
-### Attendees - Kelli Johnson & Chantel Wetzel
+### Attendees - Kelli Johnson &
 ### Interactive stock assessment documents
 DFO is starting to produce interactive stock assessment documents using [Shiny](https://shiny.rstudio.com/) to create an [app](https://shiny.rstudio.com/articles/interactive-docs.html). A web search led to me finding other groups that summarize their data using Shiny as well, e.g., [NWFSC Economics Program](https://dataexplorer.northwestscience.fisheries.noaa.gov/fisheye/), [IPHC](https://iphc.int/data/setline-survey-catch-per-unit-effort), [AKFIN](http://psesv.psmfc.org/).
 ### Goal
 Produce a stock assessment document using LaTex that populates an interactive document available via html and a pdf that is a static, but complete, document similar to what reviewers and managers are used to reading.
 
 ## 2020-06-22
-### Attendees - Kelli Johnson
+### Attendees - Kelli Johnson & Chantel Wetzel
 ### Topic - Create user friendly assessment template with automated table/figure functionality 
 - Discussed the end goal of having both html and pdf documents for users to access.
 - What items (e.g., diagnostics) is every assessment required to have? How can we automate this? Discussed creating a package with wrapper function to run all standard model diagnostic runs, create tables and figures for the document (profiles, jitter, retrospectives). This will allow for a standardize output product which can be incorporated easily in the assessment documentation product.
