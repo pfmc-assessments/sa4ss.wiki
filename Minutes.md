@@ -30,14 +30,17 @@ Produce a stock assessment document using LaTex that populates an interactive do
 ## 2020-06-22
 ### Attendees - Kelli Johnson & Chantel Wetzel
 ### Topic - Create user friendly assessment template with automated table/figure functionality 
-- Discussed the end goal of having both html and pdf documents for users to access.
-- What items (e.g., diagnostics) is every assessment required to have? How can we automate this? Discussed creating a package with wrapper function to run all standard model diagnostic runs, create tables and figures for the document (profiles, jitter, retrospectives). This will allow for a standardize output product which can be incorporated easily in the assessment documentation product.
-- In that same vain create standardized paragraphs for items that are included across assessments (e.g., basic survey description) and standardized figure captions.
+- Discussed the end goal of having both html and pdf documents for users to access. The pdf is of highest priority right now because pdf documents are mandatory for archiving and necessary for people to review the document in a printed version. We can add functionality along the way that provides html output, but this should not be our main focus. Thus, rmd files should be able to provide what we need at the moment and it will allow more people to feel comfortable with the process.
+- What items (e.g., diagnostics) is every assessment required to have? How can we automate this? Discussed creating a package with wrapper function to run all standard model diagnostic runs, create tables and figures for the document (profiles, jitter, retrospectives). This will allow for a standardize output product which can be incorporated easily in the assessment documentation product. A potential name of this package would be m4ss and it could be stored in the r4ss community.
+- In that same vain, create standardized paragraphs for items that are included across assessments (e.g., basic survey description) and standardized figure captions.
 ### Goal: Create sa4ss package for writing assessments and creating standardized input/output which will reduce user work load or recreating the same items across assessments.
 ### To-Do
 - Find example documents/interfaces that can be used as a model for our document
 - Create list of items to include: standardized paragraphs, package for standardized model diagnostics/tasks, package for document creation.
-- Create and push draft assessment bib file
+- bib files
+    - Create and push draft bib file that contains all previous assessments
+    - Create and push draft bib file of relevant peer reviewed journal articles
+    - Create a template entry in each bib file to structure all entries
 - Create flow chart of how items will interlink across the project.
  
 
