@@ -2,6 +2,7 @@
 - [2019-10-16](#2019-10-16)
 - [2019-10-24](#2019-10-24)
 - [2020-06-22](#2020-06-22)
+- [2020-08-11](#2020-08-11)
 
 ## 2019-10-16
 ### Attendees - Kelli Johnson, Chantel Wetzel
@@ -42,5 +43,13 @@ Produce a stock assessment document using LaTex that populates an interactive do
     - Create and push draft bib file of relevant peer reviewed journal articles
     - Create a template entry in each bib file to structure all entries
 - Create flow chart of how items will interlink across the project.
- 
+
+## 2020-08-11
+### Attendees - Kelli Johnson, Chantel Wetzel
+### Goal: Touch base regarding sa4ss and nwfscDiag
+### To-Do
+- Run sa4ss and nwfscDiag on a model other than simple (KFJ)
+- fix parameter names and bounds of profile in profiling function
+- found that `knitr::combine_words()` produces an oxford comma list.
+
 
