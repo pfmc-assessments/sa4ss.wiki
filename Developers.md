@@ -2,3 +2,4 @@
 
 * [Minutes](minutes)
 * [Pandoc](pandoc)
+* [Resources](resources)
