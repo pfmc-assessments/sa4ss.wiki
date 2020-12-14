@@ -1,15 +1,17 @@
-# Pandoc templates
+## Pandoc templates
 
 Pandoc uses templates to translate documents by pulling information from templates to add things such as headers and footers. Think about all of the text that comes before \begin{document} in a native .tex file if you are building a pdf from a single file without a style guide. There is typically a lot of text here that is absent from a native .md file. Pandoc basically adds all of this header information for you. To see what is added by default, navigate to the command line and type
 ```
 pandoc -D latex
 ```
-where -D is to show the template for the type of format that the user specifies, here it was latex. Other options include html and opendocument. You can save this information to a file by running
+where -D is to show the template for the type of format that the user specifies, here it was latex. Other options include html and opendocument. You can save this information to a file named pandoclatextamplate.tex by calling the following command from the command line:
 ```
 pandoc -D latex >> pandoclatextemplate.tex
 ```
 ### Variables
-Pandoc templates use variables to set information. These variables can be present in the style files, YAML headers, or set using `pandoc -V/--variable`. Users can implement custom templates that set these variables, but one must be aware that pandoc is constantly changing, and thus, your custom template might also need to change. Therefore, the most sustainable development path going forward would be to fork and clone the repository and implement your changes to the forked version of the default template. Then, one could add their changes, commit them, and rebase from the upstream master branch. This workflow would ensure that your template is always compatible with the current template.
+Pandoc templates use variables to set information. These variables can be present in the style files, YAML headers, or set using `pandoc -V/--variable`. 
+
+Users can write their own custom templates that set and manipulate these variables, but be aware that pandoc is constantly changing, and thus, your custom template might also need to change. Therefore, the most sustainable development path going forward would be to fork and clone the [repository that stores the code for pandoc](https://github.com/jgm/pandoc) and implement your changes to the forked version of the default template. Then, one could add changes, commit them, and rebase from the upstream master branch. This workflow ensures that your template is always compatible with the current template.
 
 ### Syntax
 
