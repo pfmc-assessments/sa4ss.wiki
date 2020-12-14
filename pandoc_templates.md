@@ -1,11 +1,10 @@
 ## Pandoc templates
 
-Pandoc uses templates to help translate documents. Templates help add information that is needed to compile a document but is not included in the main file that you are editing. For example, think about all of the text that comes before \begin{document} in a native .tex file. This information is missing in markdown files. Pandoc adds all of this header information for you. To see what is added by default, navigate to the command line and call
+Pandoc uses templates to help translate documents. Templates help add information that is needed to compile a document but is not included in the main file that you are editing. For example, think about all of the text that comes before \begin{document} in a native .tex file. This information is missing in markdown files. Pandoc adds all of this header information for you.
+
+To see what is added by default, add -D to a call to pandoc navigate to see a default template. You can also save this output to a file (e.g., pandoclatextamplate.tex) or call a different template other than the one for latex by changing the statement after -D to html or opendocument.
 ```
 pandoc -D latex
-```
-where -D specifies to pandoc that you want to see a default template, and here, the template you want to see is the default LaTex template. Other default templates that I know about include html and opendocument. You can save the template to a file named pandoclatextamplate.tex by calling the following:
-```
 pandoc -D latex >> pandoclatextemplate.tex
 ```
 
