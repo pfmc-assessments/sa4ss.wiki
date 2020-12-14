@@ -1,4 +1,5 @@
 ## Categories
 
-* [Users](users)
-* [Developers](developers)
+* [Minutes](minutes)
+* [Pandoc](pandoc)
+* [Resources](resources)
