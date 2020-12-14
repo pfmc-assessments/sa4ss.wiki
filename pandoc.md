@@ -1,5 +1,5 @@
 # Pandoc manual
-Pandoc is a powerful command line tool available for all operating systems that transcribes text from one type of document to another. It is used behind the scenes by the R package rmarkdown to translate markdown to latex and then translate the latex file to a resulting html or pdf files. Thus, pandoc is an integral part of creating a 508 compliant document. This help page is hyper-focused on the options within pandoc that facilitate compliance of pdf documents generated using templates within the sa4ss R package. For full documentation of [pandoc](www.pandoc.org) see the user [manual](www.pandoc.org/index.html).
+Pandoc is a powerful command line tool available for all operating systems that transcribes text from one type of document to another. It is used behind the scenes by the R package rmarkdown to translate markdown to latex and then translates the latex file to a resulting html or pdf file. Thus, pandoc is an integral part of creating a 508 compliant document. This help page is hyper-focused on the options within pandoc that facilitate compliance of pdf documents generated using templates within the sa4ss R package. For full documentation of [pandoc](www.pandoc.org) see the user [manual](www.pandoc.org/index.html).
 
 ## [Headers](pandoc_headers)
 
