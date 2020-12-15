@@ -1,7 +1,8 @@
 Table of contents
-- [Filters](#Filters]
+- [Filters](#Filters)
 - [Abstract Syntax Tree (AST)](#Abstract-Syntax-Tree-AST)
 - [Lua](#Lua)
+- [508 compliance](508-compliance)
 
 ## Filters
 When transcribing a document with [pandoc](pandoc.org/lua-filters.html), [filters](github.com/pandoc/lua-filters) can be used to change input values to different output values. For example, rmarkdown within R uses filters to insert page breaks and create custom blocks.
