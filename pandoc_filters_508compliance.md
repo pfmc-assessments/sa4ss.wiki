@@ -1,10 +1,10 @@
-### 508 compliance
-The road towards compliance was not linear and I believe that part of the process is in learning about the failed attempts as well as the successful events. Thus, these notes include unproductive content as well as productive information that should be used going forward.
-
 Table of contents
 - [accpdf](#accpdf)
 - [jq](#jq)
 - [Unsolved mysteries](#unsolved-mysteries)
+
+### 508 compliance
+The road towards compliance was not linear and I believe that part of the process is in learning about the failed attempts as well as the successful events. Thus, these notes include unproductive content as well as productive information that should be used going forward.
 
 #### accpdf
 I learned about lua filters from [accpdf](https://github.com/klpn/accpdf) while trying to figure out how to make pdf files 508 compliant. I stripped the Julia code out of the example and compiled the `.md` file on my machine. This file was seen as nearly compliant by Stacey Miller and her IT help at the West Coast Regional Office. I then continued down this road of filters and integrated the `.latex` file into the `sadraft.tex` file that serves as the latex template file for all stock assessments built using the sa4ss package. Next, I added the `tagged-filter.lua` and the `makefile` to the skeleton folder so that they would be copied into the stock assessment directory. Some tweaking of the latex code was needed to work with bookdown and existing code. I then added the filter to the call to pandoc by bookdown. This allowed for the removal of the makefile. Though, I think I still need to add the sed call somewhere. At this point, tables were still not compliant.
