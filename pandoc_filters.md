@@ -14,7 +14,9 @@ xfun::tree(jsonlite::fromJSON('ast.json, simplifyVector = FALSE))
 ```
 The AST will be represented as a recursive list. Knowing about the AST will be helpful when trying to use filters because filters modify the AST. Manipulation of the AST is more robust than regex because it manipulates structured data rather than text. For example, regex can pick up a hash tag in a sentence rather than just when they are used to specify a header whereas using structures would only look at headers no matter where the hash symbol occurs in a document. 
 
-Each element of the AST has a label. For example, a table will be labelled as such, "Table". Another common label is "RawBlock" where the structure has two elements, `format` and `content`. Typical formats of a RawBlock include "latex" and "html". To see more details about available structures within the AST see the [AST pandoc documentation](metacpan.org/pod/Pandoc::Elements).
+Each element of the AST has a label. For example, a table will be labelled as such, "Table". Another common label is "RawBlock" where the structure has two elements, `format` and `content`. Typical formats of a RawBlock include "latex" and "html". To see more details about available structures within the AST see the [AST pandoc documentation](https://metacpan.org/pod/Pandoc::Elements).
+
+Pandoc has built-in functions to manipulate these structures. For example, `is_block` will return TRUE if the structure is a block element.
 
 ### Lua
 Pandoc uses a scripting language called [lua](lua.org) to filter the latex output. Everything necessary to perform the filtering comes with the installation of pandoc, but more functionality can be utilized if you [have lua on your system](https://www.lua.org/download.html). For example, pandoc provides a sample filter file called sample.lua, the first line of code will produce error messages if your syntax is wrong, where the second line will not show these helpful warnings.
