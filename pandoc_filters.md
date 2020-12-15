@@ -1,5 +1,6 @@
+Table of contents
 - [Filters](#Filters]
-- [Lua](Lua)
+- [Lua](#Lua)
 
 ## [Filters](pandoc.org/lua-filters.html)
 When transcribing a document with pandoc, [filters](github.com/pandoc/lua-filters) can be used to change input values to different output values. For example, rmarkdown within R uses filters to insert page breaks and create custom blocks.
