@@ -37,4 +37,4 @@ Pandoc filters contain functions written in lua that manipulate portions of the 
 
 Read [this article](http://lua-users.org/lists/lua-l/2007-11/msg00248.html) for more information on why one should use lua.
 
-### [508 compliance](pandoc_filters_508 compliance)
+### [508 compliance](pandoc_filters_508compliance)
