@@ -5,7 +5,7 @@ An example of how lua filters can be used is provided in the rmarkdown package
 ```
 vignette("lua-filters", package = "rmarkdown")
 ```
-Another example that may be more familiar is the use of `pandoc-citeproc` for the creation of references.
+Another example that may be more familiar is the use of `pandoc-citeproc` in the typical command line call to pandoc that facilitates creating references within a document. Converting the reference tags to the appropriate reference notation given their type and location is done using filters. It is just that this process has been highly used and iteratively refined such that there are very few bugs and users are more familiar with the process than for other filters.
 
 ### Abstract Syntax Tree (AST)
 When converting documents, pandoc creates an abstract syntax tree (AST), which is basically a json structure. For example, a markdown document called ast.md with a single header and a single line of text will have one header and one paragraph in the AST. You can see this structure using JSON output, e.g., `pandoc -f markdown -t json -o ast.json ast.md` and the resulting json file can be read into R using 
