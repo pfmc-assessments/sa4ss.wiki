@@ -27,6 +27,9 @@ There is a long list of variables that are specific to beamer slides, for exampl
 
 There is a long list of variables that are specific to creating a pdf. These variables are specific to the engine used, but are similar across engines. For example, `natbiboptions` lists the options for `natbib`.
 
+#### Body variable
+The body of a LaTeX document, defined in a template via `$body$` will be the code generated from the Markdown document, e.g., everything after the YAML header. The body will typically go between the `\begin{document}` and `\end{document}` clauses. 
+
 #### Delimiters around variables in a template
 ```
 $foo$
