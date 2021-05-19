@@ -22,3 +22,9 @@
 * pandoc
   * filters
     * [Lua filters](fossies.org/linux/pandoc/doc/lua-filters.md)
+
+## 508 compliance
+
+  * [section508](www.section508.gov)
+  * [NOAA Central Library 508](https://noaa.libguides.com/Secion508)
+  * Robert Bayley robert.bayley@noaa.gov
