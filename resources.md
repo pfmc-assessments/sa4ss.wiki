@@ -19,6 +19,10 @@
   * templates - many of which are on [github](https://github.com/search?q=pandoc+template)
     * [personalized title page and other bells and whistles](https://github.com/Wandmalfarbe/pandoc-latex-template)
     * [rmarkdown cookbook example](https://bookdown.org/yihui/rmarkdown-cookbook/latex-template.html)
+* rmarkdown
+  * parameterized reports
+    * [purrr with parameterized reports](https://urban-institute.medium.com/iterated-fact-sheets-with-r-markdown-d685eb4eafce)
+    * [text output with parameterized reports](https://stackoverflow.com/questions/46226364/passing-parameters-in-rmarkdown-to-the-text-or-headings)
 * pandoc
   * filters
     * [Lua filters](fossies.org/linux/pandoc/doc/lua-filters.md)
