@@ -14,6 +14,7 @@
   * [`knitr::combine_words()`](https://github.com/yihui/knitr/blob/d35590d5361255be6673c9ea95646fe9ca5e45d9/R/utils.R) a fabulous function to make a list of words with proper commas and connecting words.
 * [xaringan](https://github.com/yihui/xaringan)
   * [Detailed presentation with code highlights](https://www.biostatistics.dk/talks/CopenhagenRuseRs-2019/index.html#19)
+  * [Bullets with names](https://nbisweden.github.io/raukrtemplate/presentation_demo.html#18)
 * LaTex
   * [TeX, LaTeX, and BibTeX resources](https://www.math.utah.edu/pub/tex/doc)
 * markdown
