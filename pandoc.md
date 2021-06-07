@@ -8,3 +8,6 @@ Pandoc is a powerful command line tool available for all operating systems that 
 ## [Filters](pandoc_filters)
 
 ## [Raw html/tex](pandoc_raw)
+
+## [Rstudio](pandoc_rstudio)
+
