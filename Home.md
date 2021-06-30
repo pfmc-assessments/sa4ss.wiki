@@ -5,4 +5,4 @@ This wiki includes information relevant to the creation, maintenance, and use of
 * [Minutes](minutes)
 * [Pandoc](pandoc)
 * [Resources](resources)
-* [Guides](guides)
+* [Guides](guides-for-sa4ss-users)
